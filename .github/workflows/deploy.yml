@@ -23,7 +23,7 @@ jobs:
     steps:
       - name: Run Alchemy deployment
         # Pin the published action release immutably.
-        uses: mynameistito/alchemy-deploy@e5efe94438fa222f7cf4db976cebb33ae42efae4 # Alchemy beta.88
+        uses: mynameistito/alchemy-deploy@0d30ab923a9ffbfaef905d127e015239cc3fdfeb # v4.0.3
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
